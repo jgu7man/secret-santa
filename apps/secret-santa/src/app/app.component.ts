@@ -9,6 +9,7 @@ import {
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { NavigationEnd, Router, RouterOutlet } from '@angular/router';
 import { filter } from 'rxjs';
+import { FacebookPixelService } from './core/services/facebook-pixel.service';
 import { FooterComponent } from './components/footer/footer.component';
 import { TopbarComponent } from './components/topbar/topbar.component';
 
@@ -22,6 +23,7 @@ import { TopbarComponent } from './components/topbar/topbar.component';
 export class AppComponent implements OnInit {
   private readonly router = inject(Router);
   private readonly destroyRef = inject(DestroyRef);
+  private readonly facebookPixel = inject(FacebookPixelService);
 
   public readonly title = 'secret-santa';
   protected readonly showTopbar = signal(true);
@@ -38,6 +40,7 @@ export class AppComponent implements OnInit {
       )
       .subscribe((event) => {
         this.updateTopbarVisibility(event.urlAfterRedirects);
+        this.facebookPixel.trackPageView();
       });
   }
 
