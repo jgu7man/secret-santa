@@ -1,0 +1,36 @@
+.meli-gift-ideas {
+  display: grid;
+  gap: var(--ss-space-2);
+  padding: var(--ss-space-4);
+  text-align: left;
+  color: var(--ss-text-on-light);
+  background-color: var(--ss-glass-light-solid);
+  border: 1px solid var(--ss-glass-border);
+  border-radius: var(--ss-radius-control);
+  box-shadow: var(--ss-glass-highlight);
+}
+
+.meli-gift-ideas-text {
+  color: var(--ss-text-muted-on-light);
+  font-size: 0.875rem;
+}
+
+.meli-gift-ideas-link {
+  justify-self: start;
+  padding: var(--ss-space-2) var(--ss-space-4);
+  font-weight: var(--ss-weight-bold);
+  color: #2d2a00;
+  background: #ffe600;
+  border-radius: var(--ss-radius-control);
+  text-decoration: none;
+}
+
+.meli-gift-ideas-link:hover,
+.meli-gift-ideas-link:focus-visible {
+  filter: brightness(0.95);
+}
+
+.meli-gift-ideas-disclosure {
+  color: var(--ss-text-muted-on-light);
+  font-size: 0.75rem;
+}
