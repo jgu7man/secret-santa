@@ -594,6 +594,22 @@
         <source>My Gift Preferences</source>
         <target>Mis Preferencias de Regalo</target>
       </trans-unit>
+      <trans-unit id="meliGiftIdeasTitle" datatype="html">
+        <source>Need gift ideas?</source>
+        <target>¿Necesitas ideas de regalo?</target>
+      </trans-unit>
+      <trans-unit id="meliGiftIdeasText" datatype="html">
+        <source>Visit Mercado Libre to pick something they’ll love, or take a look at our suggestions.</source>
+        <target>Visita Mercado Libre para elegir algo que le encante, o échale un vistazo a nuestras sugerencias.</target>
+      </trans-unit>
+      <trans-unit id="meliGiftIdeasCta" datatype="html">
+        <source>Browse gifts on Mercado Libre</source>
+        <target>Ver regalos en Mercado Libre</target>
+      </trans-unit>
+      <trans-unit id="meliGiftIdeasDisclosure" datatype="html">
+        <source>Affiliate link: it costs you nothing extra and helps keep this app free.</source>
+        <target>Enlace de afiliado: no te cuesta nada extra y ayuda a mantener esta app gratis.</target>
+      </trans-unit>
       <trans-unit id="theirPreferencesTitle" datatype="html">
         <source>Their Gift Preferences:</source>
         <target>Sus Preferencias de Regalo:</target>
